@@ -7,7 +7,7 @@
     "render": "remotion render Trailer ../docs/media/trailer.mp4"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.538",
+    "@remotion/cli": "4.0.549",
     "@remotion/gif": "4.0.538",
     "react": "19.3.1",
     "react-dom": "19.3.1",
